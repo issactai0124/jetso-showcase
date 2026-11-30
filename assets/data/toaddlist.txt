@@ -1756,3 +1756,15 @@ title="OK便利店：會員至抵價（至2/12）"|shop="OK便利店"|payment="�
 title="半島漁港：週末晚市超值優惠（星期六日）"|shop="半島漁港"|applicable_days_of_week="6,7"|text="餐廳"|result=0
 title="龍豐：每週精選推廣（30/11-6/12）"|shop="龍豐"|start_date="2024-11-30"|end_date="2024-12-06"|text="普通特價宣傳"|result=0
 title="大快活：環保還煲 送$8現金券"|shop="大快活"|amt=8|text="餐廳"|result=0
+title="MTR Mobile：港鐵即時賞（30/11）"|shop="MTR"|payment="MTR Mobile會員"|start_date="2024-11-30"|end_date="2024-11-30"|text="不符合商店類型"|result=0
+title="萬寧：今日出位價（30/11）"|shop="萬寧"|text="任何人都可以享受的普通特價"|result=0
+title="百佳超級市場最新優惠（30/11）"|shop="百佳超級市場"|text="缺乏會員或特定支付方式門檻，屬一般特價宣傳"|result=0
+title="7-Eleven：買7-SELECT經典三文治 送雀巢咖啡Café系列美式咖啡（至1/12）"|shop="7-Eleven"|end_date="2024-12-01"|text="任何人均可享用的普通促銷優惠，缺乏會員或特定支付方式門檻"|result=0
+title="JHC 真好城﻿：八達通 購物滿$120 即減$15"|shop="JHC 真好城"|payment="八達通"|min_spend=120|amt=15|text="家居用品店"|result=0
+title="大家樂：Club100會員限定 全日賞（至27/12）"|shop="大家樂"|text="餐廳"|result=0
+title="中銀保誠資產管理 – MPF投資經理：午間快閃請您食雪糕（至4/12）"|shop="中銀保誠資產管理"|start_date="2026-11-30"|end_date="2026-12-04"|text="非指定商店類型及一般大眾推廣"|result=0
+title="鴻福堂：港式小食套餐 $20（至6/12）"|shop="鴻福堂"|end_date="2024-12-06"|text="任何人均可享用的普通特價"|result=0
+title="KFC：最新「肯！抵 Deal」優惠（至10/12）"|shop="KFC"|end_date="2024-12-10"|text="餐廳"|result=0
+title="OK便利店：限時優惠（至6/12）"|shop="OK便利店"|end_date="2024-12-06"|text="任何人都可以享受的普通特價"|result=0
+title="爭鮮外帶壽司：APP會員優惠（1-30/12）"|shop="爭鮮外帶壽司"|text="餐廳"|result=0
+title="麥當勞：Pokémon美食 第二浪（1/12起）"|shop="麥當勞"|text="餐廳"|result=0
