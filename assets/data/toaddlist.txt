@@ -1789,3 +1789,20 @@ title="OK便利店：限時優惠（2-6/12）"|shop="OK便利店"|start_date="20
 title="壽司郎：新主菜單商品（2/12起）"|shop="壽司郎"|text="餐廳"|result=0
 title="海港飲食：長腳蟹/龍蝦乳豬宴"|shop="海港飲食"|text="餐廳"|result=0
 title="萬寧：星期三氹氹你 優惠大放送（2/12）"|shop="萬寧"|applicable_days_of_week=3|text="沒有指定支付方式或會員資格"|result=0
+title="MTR Mobile：港鐵即時賞（2/12）"|shop="MTR Mobile"|text="非指定商店類型及無門檻的推廣活動"|result=0
+title="百佳超級市場最新優惠（2/12）"|shop="百佳超級市場"|text="未有提供具體的會員或指定支付工具門檻"|result=0
+title="屈臣氏：星期三樂賞日（2/12）"|shop="屈臣氏"|applicable_days_of_week=3|text="純特價或推廣活動，未明確指出必須特定會員或特定支付方法"|result=0
+title="AEON：周三新鮮日（2/12）"|shop="AEON"|text="無門檻的普通週末/星期三特價優惠，非會員或特定支付專屬"|result=0
+title="美心西餅：新登場 聖誕意大利果子麵包"|shop="美心西餅"|text="新品推廣，任何人皆可購買的普通特價，無特定會員或支付門檻"|result=0
+title="759 阿信屋：冬藏好物祭 全線7折（至6/12）"|shop="759阿信屋"|rate=0.3|start_date="2025-12-02"|end_date="2025-12-06"|applicable_days_of_week="1,2,3,4,5,6,7"|text="全線貨品7折優惠"|result=0
+title="元氣壽司：「冬祭り」餐目"|shop="元氣壽司"|text="餐廳"|result=0
+title="Jollibean：日日驚喜 指定飲品 $28（至31/12）"|shop="Jollibean"|end_date="2024-12-31"|text="普通特價"|result=0
+title="7-Eleven：今期「$10一口價」限時優惠（至15/12）"|shop="7-Eleven"|payment="yuu 會員"|end_date="2024-12-15"|text="yuu 會員購買指定盒裝牛奶飲品可享買5送1優惠"|result=1
+title="東海堂：限時優惠（至6/12）"|shop="東海堂"|min_spend=0|amt=6|start_date="2026-12-01"|end_date="2026-12-06"|text="任何人均可享用的門市特價，不設會員或指定支付門檻"|result=0
+title="蘋果樹：童書繪本聖誕大開倉 低至$10（3-8/12）"|shop="蘋果樹"|start_date="2026-12-03"|end_date="2026-12-08"|text="服裝店、家具店、百貨公司、小店等非指定類型"|result=0
+title="美心MX：長者優惠 全日8折（至14/12）/ 晚市75折（3/12）"|shop="美心MX"|payment="長者咭、樂悠咭或長者八達通"|rate=0.2|start_date="2023-12-01"|end_date="2023-12-14"|text="餐廳"|result=0
+title="麒麟啤酒：換購 麒麟一番搾 · 漸變不鏽鋼杯（至16/12）"|shop="7-Eleven / OK便利店"|min_spend=48|start_date="2026-12-02"|end_date="2026-12-16"|text="任何人都可以享受的普通換購推廣，未符合指定會員或特定支付條件"|result=0
+title="壽司郎：冬日拖羅祭"|shop="壽司郎"|text="餐廳"|result=0
+title="7-Eleven：7CAFÉ X 十八Bro限量換購推廣 - 十八Bro化身雙層吸管杯（至29/12）"|shop="7-Eleven"|min_spend=180|start_date="2026-12-02"|end_date="2026-12-29"|text="任何人都可參與的換購推廣，欠缺特定會員或支付門檻"|result=0
+title="譚仔雲南米線：首度推出「土匪烤魚扒」/ 晚市套餐 $69起（至31/12）"|shop="譚仔雲南米線"|text="餐廳"|result=0
+title="大生生活超市：今期精選優惠（至15/12）"|shop="大生生活超市"|end_date="2024-12-15"|text="普通特價，無會員或特定支付限制"|result=0
