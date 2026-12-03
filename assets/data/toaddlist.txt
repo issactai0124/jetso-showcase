@@ -1806,3 +1806,22 @@ title="壽司郎：冬日拖羅祭"|shop="壽司郎"|text="餐廳"|result=0
 title="7-Eleven：7CAFÉ X 十八Bro限量換購推廣 - 十八Bro化身雙層吸管杯（至29/12）"|shop="7-Eleven"|min_spend=180|start_date="2026-12-02"|end_date="2026-12-29"|text="任何人都可參與的換購推廣，欠缺特定會員或支付門檻"|result=0
 title="譚仔雲南米線：首度推出「土匪烤魚扒」/ 晚市套餐 $69起（至31/12）"|shop="譚仔雲南米線"|text="餐廳"|result=0
 title="大生生活超市：今期精選優惠（至15/12）"|shop="大生生活超市"|end_date="2024-12-15"|text="普通特價，無會員或特定支付限制"|result=0
+title="樓上/安記/大棧/尚品：最新優惠（3/12）"|shop="樓上/安記/大棧/尚品"|start_date="2024-12-03"|text="普通特價或未提及會員/特定支付方式要求"|result=0
+title="美心MX：+$1換購凍/熱奶茶（3/12）"|shop="美心MX"|text="餐廳"|result=0
+title="聖安娜：買高纖包/Clean Label系列 送雀巢咖啡Café系列（至4/12）"|shop="聖安娜"|start_date="2024-11-30"|end_date="2024-12-04"|text="任何人均可享受的普通促銷，缺乏會員或特定支付方式門檻"|result=0
+title="7-Eleven：換購 Sanrio characters 心願留言錄音機（3/12起）"|shop="7-Eleven"|start_date="2024-12-03"|text="任何人均可參與的普通換購活動，缺乏會員或特定支付方式門檻"|result=0
+title="滙豐信用卡：「萬寧」簽賬 高達10%「獎賞錢」回贈（至28/2）"|shop="萬寧"|payment="滙豐信用卡"|rate=0.1|end_date="2025-02-28"|text="憑滙豐信用卡於萬寧簽賬可享高達10%獎賞錢回贈"|result=1
+title="東海堂：全新「朱古力豆乳棒」"|shop="東海堂"|text="新品推廣且無會員或特定支付門檻"|result=0
+title="美亞廚具：聖誕優惠 低至2折（至3/1）"|shop="美亞廚具"|start_date="2026-12-01"|end_date="2027-01-03"|text="不符商店類型及屬於任何人均可享用的普通特價"|result=0
+title="7-Eleven：本週優惠（至8/12）"|shop="7-Eleven"|text="任何人都可以享受的普通特價"|result=0
+title="爭鮮外帶壽司：坑口店 開幕優惠（4-6/12）"|shop="爭鮮外帶壽司"|start_date="2024-12-04"|end_date="2024-12-06"|text="餐廳且為任何人均可享有的普通特價"|result=0
+title="小寧波湯圓1951：請你食湯圓（4-6/12、11-13/12）"|shop="小寧波湯圓"|start_date="2024-12-04"|end_date="2024-12-13"|applicable_days_of_week="5,6,7"|text="任何人均可參與的新品推廣"|result=0
+title="喜茶：奧海城店開幕 買1送1（4-6/12）"|shop="喜茶"|text="餐廳；任何人均可享受的普通開幕優惠"|result=0
+title="GU：感謝節（4-13/12）"|shop="GU"|start_date="2024-12-04"|end_date="2024-12-13"|text="服裝店"|result=0
+title="吉野家：極濃狂野 第三季"|shop="吉野家"|text="餐廳"|result=0
+title="すき家 Sukiya：薄切燒牛肉丼（4/12起）"|shop="すき家 Sukiya"|text="餐廳"|result=0
+title="AEON STYLE： 荔枝角店 開幕優惠（4-21/12）"|shop="AEON STYLE"|text="百貨公司"|result=0
+title="麥當勞：KITKAT新地 x 美祿系列 @甜品站（4/12起）"|shop="麥當勞"|text="餐廳"|result=0
+title="佳宝食品超級市場：週週佳驚喜（4-9/12）"|shop="佳宝食品超級市場"|start_date="2023-12-04"|end_date="2023-12-09"|text="任何人都可以享受的普通特價、減價宣傳、週末優惠、新品推廣等，沒有指定會員或特定支付要求"|result=0
+title="鴻福堂：全新健康餐 棗香慢燉牛肉套餐/川味口水雞套餐 試嚐價（至13/12）"|shop="鴻福堂"|end_date="2023-12-13"|text="任何人均可享用的試嚐價，不設會員或特定支付要求"|result=0
+title="永安百貨：冬季超值大減價（4/12-10/1）"|shop="永安百貨"|text="百貨公司"|result=0
