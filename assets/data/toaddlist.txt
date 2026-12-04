@@ -1825,3 +1825,25 @@ title="麥當勞：KITKAT新地 x 美祿系列 @甜品站（4/12起）"|shop="�
 title="佳宝食品超級市場：週週佳驚喜（4-9/12）"|shop="佳宝食品超級市場"|start_date="2023-12-04"|end_date="2023-12-09"|text="任何人都可以享受的普通特價、減價宣傳、週末優惠、新品推廣等，沒有指定會員或特定支付要求"|result=0
 title="鴻福堂：全新健康餐 棗香慢燉牛肉套餐/川味口水雞套餐 試嚐價（至13/12）"|shop="鴻福堂"|end_date="2023-12-13"|text="任何人均可享用的試嚐價，不設會員或特定支付要求"|result=0
 title="永安百貨：冬季超值大減價（4/12-10/1）"|shop="永安百貨"|text="百貨公司"|result=0
+title="MTR Mobile：港鐵即時賞（4/12）"|shop="MTR Mobile"|text="不符合商店類型"|result=0
+title="百佳超級市場最新優惠（4/12）"|shop="百佳超級市場"|start_date="2024-12-04"|text="缺乏會員或特定支付方式門檻資訊"|result=0
+title="惠康超級市場最新優惠（4/12）"|shop="惠康超級市場"|text="缺乏會員或特定支付方式門檻之一般優惠"|result=0
+title="屈臣氏最新購物優惠（4/12）"|shop="屈臣氏"|text="缺乏會員或特定支付方式資訊"|result=0
+title="萬寧：周五購物攻略（4/12）"|shop="萬寧"|start_date="2024-04-12"|end_date="2024-04-12"|applicable_days_of_week=5|text="任何人均可享受的普通特價"|result=0
+title="阿波羅 Appolo：MagicCone/PariCone 限時優惠（至6/12）"|shop="阿波羅 Appolo"|end_date="2024-12-06"|text="任何人都可以享受的普通特價"|result=0
+title="Daiso Japan / Living Plaza：週末優惠（至6/12）"|shop="Daiso Japan / Living Plaza"|end_date="2024-12-06"|text="週末優惠且無特定支付或會員門檻"|result=0
+title="7-Eleven：烤蕃薯/烤粟米 $11/件（至15/12）    "|shop="7-Eleven"|start_date="2026-12-02"|end_date="2026-12-15"|text="普通特價，沒有會員或特定支付方式門檻"|result=0
+title="AEON：週末勁減（至6/12）"|shop="AEON"|end_date="2024-12-06"|text="百貨公司及週末優惠"|result=0
+title="美心西餅：新登場 法式忌廉卷"|shop="美心西餅"|text="新品推廣且無特定支付方式或會員門檻"|result=0
+title="莎莎：X'mas 閃耀聖誕套裝（至28/12）"|shop="莎莎"|end_date="2024-12-28"|text="普通特價或新品推廣，非會員或特定支付方式專屬"|result=0
+title="美心MX：外賣燒味 低至6折（至23/12）/ 全新口味「蜜蔗醬香雞」"|shop="美心MX"|start_date="2026-12-03"|end_date="2026-12-23"|text="餐廳及一般大眾優惠"|result=0
+title="雲閃付App：交稅 立減高達$1,280 第2波加推（至18/12）"|shop="雲閃付App"|payment="指定白金或鑽石卡"|min_spend=10000|amt=68|start_date="2026-12-04"|end_date="2026-12-18"|text="不符合商店類型：交稅優惠不屬於超市、便利店、食品店、餅店或健康美容店"|result=0
+title="KFC：冬日期間限定 全新「好肯夠薑系列」"|shop="KFC"|text="餐廳"|result=0
+title="7-Eleven：5天限定（至8/12）"|shop="7-Eleven"|payment="yuu會員"|end_date="2024-12-15"|text="yuu會員購買7PREMIUM食品／飲品買7送1或以積分兌換現金券"|result=1
+title="大家樂：冬至盆菜 早鳥優惠 + 5大額外賞（至16/12）"|shop="大家樂"|text="餐廳"|result=0
+title="屈臣氏：無門檻88折（5/12）"|shop="屈臣氏"|rate=0.88|end_date="2025-12-05"|text="無門檻88折，任何人皆可享有，缺少特定支付或會員限制門檻"|result=0
+title="青山醫院：65周年開放日（5/12）"|shop="青山醫院"|text="醫院活動，不屬於超市、便利店、食品店、餅店、健康美容店"|result=0
+title="萬寧：全場無門檻 88折（5/12）"|shop="萬寧"|payment="滙豐信用卡"|rate=0.12|start_date="2026-12-05"|end_date="2026-12-05"|applicable_days_of_month=5|text="12月5日門市全場無門檻即享88折"|result=1
+title="AEON：聖誕驚喜 限時賞（至16/12）"|shop="AEON"|text="百貨公司"|result=0
+title="惠康：冬至大折日 門市全店88折（5/12）"|shop="惠康"|min_spend=168|rate=0.12|start_date="2024-12-05"|end_date="2024-12-05"|text="普通特價，任何人皆可享受，不符合會員或特定支付方式的門檻要求"|result=0
+title="優品360：最新優惠（至24/12）"|shop="優品360"|end_date="2024-12-24"|text="普通特價宣傳，未有要求特定支付方法或會員專屬門檻"|result=0
