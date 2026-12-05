@@ -1856,3 +1856,9 @@ title="Subway：全新 雞肉蘑菇湯 配蒜香包 $28​"|shop="Subway"|text="
 title="7-Eleven：Chef Olivier Elzer 聯乘 法式烘焙/甜品/輕食 / 十八Bro黑芝麻系列"|shop="7-Eleven"|text="新品推廣，任何人皆可享受，沒有會員或特定支付方式門檻"|result=0
 title="IKEA 宜家：本週優惠﻿ IKEA 365+ 透明玻璃杯 $6.9（至9/12）"|shop="IKEA"|text="家具店"|result=0
 title="東海堂： 新品 -18°C 冷凍甜品系列 - 濃厚芝士 Cube Little"|shop="東海堂"|text="新品推廣，任何人皆可購買，非會員或特定支付方式專屬優惠"|result=0
+title="一田超市：挑戰特價（至10/12）"|shop="一田超市"|end_date="2024-12-10"|text="普通特價，非會員或特定支付方式優惠"|result=0
+title="鈣思寶：免費換領 15克高蛋白質朱古力豆乳（至31/12）"|shop="鈣思寶"|end_date="2024-12-31"|text="非指定商店類型及一般推廣活動"|result=0
+title="大家樂：會員限定 手機點餐 全日滿$50 減$10（至14/12）"|shop="大家樂"|payment="會員"|min_spend=50|amt=10|end_date="2024-12-14"|text="餐廳"|result=0
+title="西九聖誕2026（至3/1）"|shop="西九文化區"|text="非指定商店類型及一般活動"|result=0
+title="奇華餅家：今期推介（至10/12）"|shop="奇華餅家"|end_date="2024-12-10"|text="任何人都可以享受的普通特價、減價宣傳或新品推廣"|result=0
+title="Uniqlo：本週優惠（至10/12）"|shop="Uniqlo"|text="服裝店"|result=0
