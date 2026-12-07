@@ -1884,3 +1884,9 @@ title="東海堂：條裝雪芳蛋糕 限時優惠（至11/12）"|shop="東海�
 title="KFC：本週「肯！抵Deal」（至11/12）"|shop="KFC"|text="餐廳"|result=0
 title="奇華餅家：賀年禮券 早鳥優惠（至31/12）"|shop="奇華餅家"|text="餅店"|result=0
 title="美心MX：節日美食 低至48折"|shop="美心MX"|text="餐廳"|result=0
+title="759 阿信屋：今期勁筍推介（至20/12）"|shop="759 阿信屋"|end_date="2023-12-20"|text="普通特價宣傳，沒有指定支付方式或會員門檻限制"|result=0
+title="大家樂：茶市 全新「OREO咖啡醬西多士」"|shop="大家樂"|text="餐廳"|result=0
+title="OK 便利店：限時優惠（至13/12）"|shop="OK 便利店"|text="缺少具體優惠內容及門檻"|result=-1
+title="松屋 Matsuya：番茄牛肉燴飯系列 8折優惠券（8-14/12）"|shop="松屋"|rate=0.20|start_date="2024-12-08"|end_date="2024-12-14"|text="餐廳"|result=0
+title="yuu：將 yuu-moji 設為個人頭像 送 5,000 yuu積分（至26/12）"|shop="yuu"|payment="yuu會員"|amt=5000|start_date="2026-12-07"|end_date="2026-12-26"|text="將 yuu-moji 設為個人頭像可獲贈 5,000 yuu積分"|result=1
+title="美心西餅：新登場 巴斯克芝士蛋糕禮盒"|shop="美心西餅"|text="餅店但屬於任何人都可以享受的普通特價或新品推廣，沒有會員或特定支付要求"|result=0
