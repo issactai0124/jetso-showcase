@@ -1875,3 +1875,12 @@ title="萬寧：回收藥物計劃（至24/12）"|shop="萬寧"|start_date="2026
 title="龍豐：每週精選推廣（7-13/12）"|shop="龍豐"|start_date="2024-12-07"|end_date="2024-12-13"|text="普通特價宣傳"|result=0
 title="大家樂：燒味外賣 超值優惠 $32起（7-13/12） "|shop="大家樂"|start_date="2026-12-07"|end_date="2026-12-13"|text="餐廳"|result=0
 title="AEON：冬日內衣展 / 舒適家居提案（至23/12）"|shop="AEON"|text="百貨公司、服裝及家具類優惠，且為一般減價宣傳"|result=0
+title="MTR Mobile：港鐵即時賞（7/12）"|shop="MTR Mobile"|payment="MTR Mobile會員"|start_date="2024-12-07"|end_date="2024-12-07"|text="不符合商店類型"|result=0
+title="萬寧：今日出位價（7/12）"|shop="萬寧"|start_date="2024-12-07"|end_date="2024-12-07"|text="任何人都可以享受的普通特價"|result=0
+title="百佳超級市場最新優惠（7/12）"|shop="百佳超級市場"|text="缺乏會員或特定支付方式門檻"|result=0
+title="惠康超級市場最新優惠（7/12）"|shop="惠康超級市場"|text="缺乏會員或特定支付方式門檻之具體優惠資訊"|result=0
+title="7-Eleven：最新優惠（7/12）"|shop="7-Eleven"|text="任何人都可以享受的普通特價、減價宣傳，缺乏會員或特定支付方式門檻"|result=0
+title="東海堂：條裝雪芳蛋糕 限時優惠（至11/12）"|shop="東海堂"|start_date="2024-12-06"|end_date="2024-12-11"|text="任何人都可以享受的普通特價"|result=0
+title="KFC：本週「肯！抵Deal」（至11/12）"|shop="KFC"|text="餐廳"|result=0
+title="奇華餅家：賀年禮券 早鳥優惠（至31/12）"|shop="奇華餅家"|text="餅店"|result=0
+title="美心MX：節日美食 低至48折"|shop="美心MX"|text="餐廳"|result=0
