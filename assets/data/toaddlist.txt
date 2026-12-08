@@ -1890,3 +1890,12 @@ title="OK 便利店：限時優惠（至13/12）"|shop="OK 便利店"|text="缺�
 title="松屋 Matsuya：番茄牛肉燴飯系列 8折優惠券（8-14/12）"|shop="松屋"|rate=0.20|start_date="2024-12-08"|end_date="2024-12-14"|text="餐廳"|result=0
 title="yuu：將 yuu-moji 設為個人頭像 送 5,000 yuu積分（至26/12）"|shop="yuu"|payment="yuu會員"|amt=5000|start_date="2026-12-07"|end_date="2026-12-26"|text="將 yuu-moji 設為個人頭像可獲贈 5,000 yuu積分"|result=1
 title="美心西餅：新登場 巴斯克芝士蛋糕禮盒"|shop="美心西餅"|text="餅店但屬於任何人都可以享受的普通特價或新品推廣，沒有會員或特定支付要求"|result=0
+title="屈臣氏：自家品牌日 3件88折（8/12）"|shop="屈臣氏"|payment="易賞錢會員"|rate=0.12|start_date="2024-12-08"|end_date="2024-12-08"|text="易賞錢會員於屈臣氏品牌日購買3件指定產品可享額外88折"|result=1
+title="大家樂：早市 滑蛋豬柳漢堡+湯粉+飲品 $29（至13/12）/ 晚市 2人餐 $99（8/12）"|shop="大家樂"|text="餐廳"|result=0
+title="惠康超級市場最新優惠（8/12）"|shop="惠康超級市場"|text="缺乏會員或特定支付方式門檻資訊"|result=0
+title="蛋撻王：感謝日 自家產品 75折（8/12）"|shop="蛋撻王"|rate=0.25|start_date="2026-12-08"|end_date="2026-12-08"|applicable_days_of_week=2|applicable_days_of_month=8|text="任何人均可享用的普通特價優惠"|result=0
+title="759 阿信屋：勁抵價（至9/12）"|shop="759 阿信屋"|end_date="2024-12-09"|text="普通特價"|result=0
+title="美心現場烘焙店：聖誕限定美食"|shop="美心現場烘焙店"|rate=0.15|start_date="2026-12-01"|end_date="2026-12-31"|text="任何人均可享用的普通減價優惠"|result=0
+title="大家樂：eatCDC網上限定 12.12冬日狂賞 送總值$120電子優惠券/餐券低至65折（8-14/12）"|shop="大家樂"|text="餐廳"|result=0
+title="龍豐：每週至抵「豐搶價」 （至14/12）"|shop="龍豐"|end_date="2024-12-14"|text="普通特價，缺乏會員或特定支付方式門檻"|result=0
+title="美心MX：12月優惠（至30/12）"|shop="美心MX"|start_date="2026-12-08"|end_date="2026-12-30"|text="餐廳"|result=0
