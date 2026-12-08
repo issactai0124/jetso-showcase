@@ -1899,3 +1899,13 @@ title="美心現場烘焙店：聖誕限定美食"|shop="美心現場烘焙店"|
 title="大家樂：eatCDC網上限定 12.12冬日狂賞 送總值$120電子優惠券/餐券低至65折（8-14/12）"|shop="大家樂"|text="餐廳"|result=0
 title="龍豐：每週至抵「豐搶價」 （至14/12）"|shop="龍豐"|end_date="2024-12-14"|text="普通特價，缺乏會員或特定支付方式門檻"|result=0
 title="美心MX：12月優惠（至30/12）"|shop="美心MX"|start_date="2026-12-08"|end_date="2026-12-30"|text="餐廳"|result=0
+title="LE CREUSET & Branded Fashion Warehouse Sale（9-14/12）"|shop="LE CREUSET & Branded Fashion"|start_date="2024-12-09"|end_date="2024-12-14"|text="服裝店及廚具店，且為一般特價宣傳"|result=0
+title="吉野家：全新「黑肉醬炒蛋漢堡」系列"|shop="吉野家"|text="餐廳"|result=0
+title="名牌服飾特賣 低至1折（9-14/12）"|shop="名牌服飾特賣"|text="服裝店"|result=0
+title="MOS Burger：日式吉列豬排漢堡"|shop="MOS Burger"|text="餐廳"|result=0
+title="運動品牌開倉清貨 低至1折（至12/12、14-16/12）"|shop="運動品牌"|end_date="2024-12-16"|text="服裝店及普通特價"|result=0
+title="永年士多：新登場 芫荽皮蛋湯車仔麵 "|shop="永年士多"|text="餐廳"|result=0
+title="AEON：周3大特賣 / 新鮮日（9/12）"|shop="AEON"|text="百貨公司且為任何人均可享受的普通特價"|result=0
+title="Buffalo牛頭牌 x Ideale Chef意美廚：廚具小家電開倉 2折起（9-20/12）"|shop="Buffalo牛頭牌 x Ideale Chef意美廚"|start_date="2024-12-09"|end_date="2024-12-20"|text="電器廚具店及一般開倉減價"|result=0
+title="OK 便利店：限時優惠（9-13/12）"|shop="OK 便利店"|start_date="2024-12-09"|end_date="2024-12-13"|text="任何人都可以享受的普通特價、減價宣傳"|result=0
+title="萬寧：星期三氹氹你 優惠大放送（9/12）"|shop="萬寧"|text="任何人都可以享受的普通特價"|result=0
