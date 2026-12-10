@@ -1923,3 +1923,22 @@ title="AEON Day：自家品牌商品 8折優惠（10/12）"|shop="AEON"|payment=
 title="吉野家：會員限定 松露脆爆堡 $19.9（10/12）"|shop="吉野家"|text="餐廳"|result=0
 title="華御結：皇牌御結日 $12（10-11/12、14-16/12）"|shop="華御結"|start_date="2024-12-10"|end_date="2024-12-16"|text="任何人均可享用的普通特價優惠，缺乏會員或特定支付方式門檻"|result=0
 title="佳宝食品超級市場：全場8折（10-27/12）"|shop="佳宝食品超級市場"|rate=0.2|start_date="2026-12-10"|end_date="2026-12-27"|text="任何人都可以享受的普通特價，缺乏會員或特定支付方式門檻"|result=0
+title="7-Eleven：魚蛋/燒賣 $11/10粒（10/12）"|shop="7-Eleven"|start_date="2024-12-10"|end_date="2024-12-10"|text="任何人均可享受的普通特價"|result=0
+title="樓上 / 安記 / 大棧：最新優惠（10/12）"|shop="樓上 / 安記 / 大棧"|text="未提及會員或特定支付門檻"|result=0
+title="萬寧 / 屈臣氏：會員日 全單95折（10/12）"|shop="萬寧 / 屈臣氏"|payment="會員"|rate=0.05|start_date="2024-12-10"|end_date="2024-12-10"|applicable_days_of_month=10|text="萬寧及屈臣氏會員於12月10日可享全單95折優惠"|result=1
+title="Daiso Japan / Living Plaza：所有$12貨品 一律$10（10/12）"|shop="Daiso Japan / Living Plaza"|start_date="2024-12-10"|end_date="2024-12-10"|applicable_days_of_month=10|text="任何人均可享受的普通特價"|result=0
+title="鴻福堂：支川貝杏仁露 $45/2（至13/12）"|shop="鴻福堂"|end_date="2024-12-13"|text="普通特價，無會員或特定支付方式門檻"|result=0
+title="韓印紅：BEST健康食品優惠（至16/12）"|shop="韓印紅"|end_date="2024-12-16"|text="普通特價宣傳，缺乏會員或特定支付方式門檻"|result=0
+title="大家樂：爆抵靚早"|shop="大家樂"|text="餐廳"|result=0
+title="美心西餅：新登場 英式紅茶海綿蛋糕"|shop="美心西餅"|text="任何人都可以享受的普通特價/新品推廣"|result=0
+title="山崎麵包：12月特價の選"|shop="山崎麵包"|text="普通特價"|result=0
+title="7-Eleven：本週優惠（至15/12）"|shop="7-Eleven"|end_date="2024-12-15"|text="任何人都可以享受的普通特價"|result=0
+title="爭鮮外帶壽司：元朗谷亭店 開幕優惠（11-13/12）"|shop="爭鮮外帶壽司"|start_date="2024-12-11"|end_date="2024-12-13"|text="餐廳且為任何人均可享受的普通特價"|result=0
+title="Visa 信用卡：繳稅優惠一覽"|shop="Visa 信用卡"|text="非指定商店類型（繳稅）"|result=0
+title="聖安娜：日日至抵價（至23/12）"|shop="聖安娜"|end_date="2024-12-23"|text="普通特價/減價宣傳"|result=0
+title="大家樂：12.12 月月「雙」賞 樂賞分快閃（至13/12）"|shop="大家樂"|payment="Club 100會員"|end_date="2026-12-13"|text="餐廳"|result=0
+title="榮華：一年一度 新界區 買二送一優惠（11-13/12）"|shop="榮華"|start_date="2024-12-11"|end_date="2024-12-13"|text="普通減價宣傳，缺乏會員或特定支付方式門檻"|result=0
+title="小米之家：MOKO 新世紀廣場授權店 開幕優惠（11/12）"|shop="小米之家"|start_date="2026-12-11"|text="電器店"|result=0
+title="Starbucks：Cinnamoroll 限定商品 / 主題分店（11/12起）"|shop="Starbucks"|text="餐廳"|result=0
+title="麥當勞：開心樂園餐 全新Pokémon匙扣玩具系列（11/12起）"|shop="麥當勞"|text="餐廳"|result=0
+title="海港飲食：冬至宴 / 冬至團圓宴（11-22/12）"|shop="海港飲食"|text="餐廳"|result=0
