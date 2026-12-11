@@ -1942,3 +1942,20 @@ title="小米之家：MOKO 新世紀廣場授權店 開幕優惠（11/12）"|sho
 title="Starbucks：Cinnamoroll 限定商品 / 主題分店（11/12起）"|shop="Starbucks"|text="餐廳"|result=0
 title="麥當勞：開心樂園餐 全新Pokémon匙扣玩具系列（11/12起）"|shop="麥當勞"|text="餐廳"|result=0
 title="海港飲食：冬至宴 / 冬至團圓宴（11-22/12）"|shop="海港飲食"|text="餐廳"|result=0
+title="MTR Mobile：港鐵即時賞（11/12）"|shop="MTR Mobile"|payment="MTR Mobile會員"|text="不符合商店類型（非超市、便利店、食品店、餅店、健康美容店）"|result=0
+title="百佳超級市場最新優惠（11/12）"|shop="百佳超級市場"|text="缺乏會員或特定支付方式門檻的資訊，且通常為任何人均可享用的普通特價"|result=0
+title="惠康超級市場最新優惠（11/12）"|shop="惠康超級市場"|text="任何人都可以享受的普通特價"|result=0
+title="屈臣氏最新購物優惠（11/12）"|shop="屈臣氏"|text="一般減價宣傳"|result=0
+title="萬寧：周五購物攻略（11/12）"|shop="萬寧"|applicable_days_of_week=5|text="普通特價、減價宣傳"|result=0
+title="7-Eleven：特濃朱古力味新地 買1送1（逢星期五）"|shop="7-Eleven"|rate=0.5|applicable_days_of_week=5|text="任何人均可享受的普通特價/週末優惠"|result=0
+title="759 阿信屋：指定產品 額外9折（至13/11）"|shop="759 阿信屋"|rate=0.1|end_date="2024-11-13"|text="任何人都可以享受的普通特價"|result=0
+title="Daiso Japan / Living Plaza：週末優惠（至13/12）"|shop="Daiso Japan / Living Plaza"|end_date="2024-12-13"|text="週末優惠且非會員或特定支付方式專屬"|result=0
+title="眼鏡88：12.12 限時優惠（至14/12）"|shop="眼鏡88"|end_date="2024-12-14"|text="非指定商店類型及普通特價優惠"|result=0
+title="阿波羅 Appolo：週末雪糕優惠（至13/12）"|shop="阿波羅"|text="任何人均可享用的普通特價優惠，缺乏會員或特定支付方式門檻"|result=0
+title="AEON：12.12購物樂（至13/12）"|shop="AEON"|end_date="2024-12-13"|text="百貨公司及任何人均可享有的普通特價"|result=0
+title="大快活：茶市 $12加配2款小食（至18/12）"|shop="大快活"|start_date="2024-12-11"|end_date="2024-12-18"|text="餐廳；任何人均可享受的普通特價"|result=0
+title="Pacific Coffee﻿：大杯裝或以上手調飲品 減$12（至13/12）"|shop="Pacific Coffee"|amt=12|start_date="2024-12-11"|end_date="2024-12-13"|text="餐廳及任何人均可享用的普通減價優惠"|result=0
+title="一粥麵：手工鮮蝦雲吞 $29/盒"|shop="一粥麵"|start_date="2024-12-11"|text="餐廳及任何人均可享用的普通特價"|result=0
+title="7-Eleven：5天限定（至15/12）"|shop="7-Eleven"|payment="yuu會員"|start_date="2024-12-11"|end_date="2024-12-15"|text="yuu會員享指定牛奶買5送1及以優惠積分兌換7-Eleven電子現金券"|result=1
+title="大家樂：火鍋蝦滑大折日 / 12.12聖誕美食 限時優惠（至14/11）"|shop="大家樂"|text="餐廳"|result=0
+title="MTR Mobile：「前奏篇：聖誕禮物夢工場」遊戲 日日贏取 20 MTR分（至15/12）"|shop="MTR Mobile"|payment="MTR Mobile 會員"|end_date="2024-12-15"|text="不符合商店類型"|result=0
