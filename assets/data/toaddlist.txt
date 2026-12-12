@@ -1970,3 +1970,9 @@ title="KFC：週末優惠（12-13/12）"|shop="KFC"|text="餐廳"|result=0
 title="大快活：雙12新會員 快閃加碼賞（至18/12）"|shop="大快活"|text="餐廳"|result=0
 title="GODIVA：指定夾心及松露巧克力 買1送1（至27/12）"|shop="GODIVA"|end_date="2026-12-27"|text="食品店"|result=0
 title="奇華餅家：今期推介（至17/12）/ 香港芭蕾舞團什錦蝴蝶酥禮盒"|shop="奇華餅家"|end_date="2024-12-17"|text="任何人皆可享有的普通特價，缺乏會員或特定支付方式的門檻限制"|result=0
+title="一田超市：挑戰特價（至17/12）"|shop="一田超市"|end_date="2024-12-17"|text="普通特價，非會員或特定支付方式優惠"|result=0
+title="香港賽馬會：浪琴香港國際賽事（13/12）"|shop="香港賽馬會"|text="不符合商店類型（賽馬/娛樂活動）"|result=0
+title="Don Don Donki：週末優惠（至13/12）"|shop="Don Don Donki"|end_date="2024-12-13"|text="任何人均可享受的週末優惠"|result=0
+title="稻香：旺角海富新店 12月13日開幕"|shop="稻香"|text="餐廳"|result=0
+title="AEON：黃金朝市優惠大放送（13/12）/ 關東煮（至31/12）"|shop="AEON"|text="普通特價或減價宣傳，無會員或特定支付門檻"|result=0
+title="Uniqlo：本週優惠（至17/12）"|shop="Uniqlo"|text="服裝店"|result=0
