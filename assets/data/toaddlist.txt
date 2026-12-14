@@ -1988,3 +1988,9 @@ title="爭鮮迴轉壽司：法式焦糖鵝肝壽司 / 極上饗宴 海陸二重
 title="吉野家：全新 豚肉生薑燒丼"|shop="吉野家"|text="餐廳"|result=0
 title="OK便利店：會員至抵價（至16/12）"|shop="OK便利店"|payment="會員"|end_date="2024-12-16"|text="OK便利店會員專享至抵價優惠至12月16日"|result=1
 title="龍豐：每週精選推廣（14-20/12）"|shop="龍豐"|start_date="2024-12-14"|end_date="2024-12-20"|text="任何人均可享受的普通特價宣傳"|result=0
+title="中銀信用卡：榮華年糕券 早鳥優惠 低至7折（至7/1）"|shop="榮華"|payment="中銀信用卡、BoC Pay或中銀卡"|rate=0.3|end_date="2025-01-07"|text="憑中銀信用卡、BoC Pay或中銀卡到榮華分店購買榮華年糕券可享7折優惠"|result=1
+title="AEON：Let's Party / 生活健與美（至24/12）"|shop="AEON"|end_date="2024-12-24"|text="百貨公司及普通特價宣傳"|result=0
+title="MTR Mobile：港鐵即時賞（14/12）"|shop="MTR Mobile"|text="不符合商店類型（非超市、便利店、食品店、餅店或健康美容店）"|result=0
+title="萬寧：今日出位價（14/12）"|shop="萬寧"|start_date="2024-12-14"|end_date="2024-12-14"|text="任何人都可以享受的普通特價"|result=0
+title="百佳超級市場最新優惠（14/12）"|shop="百佳超級市場"|text="一般減價宣傳且缺乏會員或特定支付方式要求"|result=0
+title="7-Eleven：最新優惠（14/12）"|shop="7-Eleven"|start_date="2024-12-14"|end_date="2024-12-18"|text="任何人都可以享受的普通特價"|result=0
