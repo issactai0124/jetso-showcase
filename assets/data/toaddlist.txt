@@ -2004,3 +2004,19 @@ title="OK 便利店：限時優惠（至20/12）"|shop="OK 便利店"|end_date="
 title="海港酒家/海港薈：指定分店 鮑魚皇子豬全包宴"|shop="海港酒家/海港薈"|text="餐廳"|result=0
 title="小米：聖誕嘉年華 低至5折（至31/12）"|shop="小米"|end_date="2024-12-31"|text="電器店及普通特價"|result=0
 title="龍豐：美食狂歡（至17/12）"|shop="龍豐"|end_date="2024-12-17"|text="普通特價宣傳，缺乏會員或特定支付方式門檻"|result=0
+title="百佳超級市場最新優惠（15/12）"|shop="百佳超級市場"|start_date="2024-12-15"|end_date="2026-12-31"|text="任何人都可以享受的普通推廣，缺乏會員或特定支付方式門檻"|result=0
+title="惠康超級市場最新優惠（15/12）"|shop="惠康超級市場"|text="普通特價"|result=0
+title="759 阿信屋：勁抵價（至16/12）"|shop="759 阿信屋"|end_date="2024-12-16"|text="普通特價，缺乏會員或特定支付門檻"|result=0
+title="WeChat Pay HK：信用卡限時優惠"|payment="WeChat Pay HK"|text="未提及具體商店，不符合商店類型要求"|result=0
+title="麥當勞：全新 雞球分享盒"|shop="麥當勞"|text="餐廳"|result=0
+title="龍豐：每週至抵「豐搶價」 （至21/12）"|shop="龍豐"|end_date="2024-12-21"|text="普通特價宣傳，非會員或特定支付方式專屬"|result=0
+title="大家樂：飽肚抵食有得揀"|shop="大家樂"|text="餐廳"|result=0
+title="名牌服飾特賣 低至1折（16-21/12）"|shop="名牌服飾"|start_date="2024-12-16"|end_date="2024-12-21"|text="服裝店"|result=0
+title="爭鮮迴轉壽司：南方藍鰭吞拿魚祭（16-20/12）"|shop="爭鮮迴轉壽司"|start_date="2024-12-16"|end_date="2024-12-20"|text="餐廳"|result=0
+title="名牌服飾/童書玩具/旅行用品開倉（16-21/12）"|shop="名牌服飾/童書玩具/旅行用品開倉"|start_date="2024-12-16"|end_date="2024-12-21"|text="服裝店"|result=0
+title="MOS Burger：APP限定 MOSの朝食印花活動（至15/1）"|shop="MOS Burger"|text="餐廳"|result=0
+title="AEON：周三新鮮日（16/12）"|shop="AEON"|text="任何人均可享用的普通特價"|result=0
+title="宜家家居 IKEA：聖誕限時優惠 低至5折（至30/12）"|shop="宜家家居 IKEA"|rate=0.5|start_date="2024-12-10"|end_date="2024-12-30"|text="家具店"|result=0
+title="美心MX：Eatizen美心薈會員限定 全日全單7折（16/12）"|shop="美心MX"|payment="Eatizen會員"|text="餐廳"|result=0
+title="OK便利店：限時優惠（16-20/12）"|shop="OK便利店"|start_date="2024-12-16"|end_date="2024-12-20"|text="普通特價，缺乏會員或特定支付方式門檻"|result=0
+title="萬寧：星期三氹氹你 優惠大放送（16/12）"|shop="萬寧"|start_date="2020-12-16"|applicable_days_of_week="3"|text="任何人都可以享受的普通特價/減價宣傳"|result=0
