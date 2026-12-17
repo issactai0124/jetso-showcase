@@ -2045,3 +2045,4 @@ title="Uniqlo：HOLIDAY SALE 優惠專區​"|shop="Uniqlo"|text="服裝店"|res
 title="屈臣氏：聖誕三連賞  買滿$188 即享 88折（18-20/12）"|shop="屈臣氏"|payment="易賞錢會員"|min_spend=188|rate=0.12|start_date="2026-12-18"|end_date="2026-12-20"|text="易賞錢會員於屈臣氏買滿$188可享88折"|result=1
 title="MOS Burger：全新「柚子味噌忌廉芝士和牛漢堡」"|shop="MOS Burger"|text="餐廳"|result=0
 title="萬寧 Mannings：門市 全場無門檻 88折（18/12）"|shop="萬寧"|payment="滙豐信用卡"|min_spend=500|rate=0.1|start_date="2024-12-18"|end_date="2027-02-28"|applicable_days_of_week="1,2,3,4,5,6,7"|text="憑指定滙豐信用卡於萬寧單一簽賬滿$500，星期五至日可享額外10%獎賞錢回贈，星期一至四則享5%"|result=1
+title="AEON：感謝日 95折（18-21/12）"|shop="AEON"|payment="AEON會員或AEON信用卡"|rate=0.05|start_date="2024-12-18"|end_date="2024-12-21"|text="AEON會員或持AEON信用卡於感謝日期間可享95折優惠"|result=1
