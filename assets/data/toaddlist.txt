@@ -2046,3 +2046,21 @@ title="屈臣氏：聖誕三連賞  買滿$188 即享 88折（18-20/12）"|shop=
 title="MOS Burger：全新「柚子味噌忌廉芝士和牛漢堡」"|shop="MOS Burger"|text="餐廳"|result=0
 title="萬寧 Mannings：門市 全場無門檻 88折（18/12）"|shop="萬寧"|payment="滙豐信用卡"|min_spend=500|rate=0.1|start_date="2024-12-18"|end_date="2027-02-28"|applicable_days_of_week="1,2,3,4,5,6,7"|text="憑指定滙豐信用卡於萬寧單一簽賬滿$500，星期五至日可享額外10%獎賞錢回贈，星期一至四則享5%"|result=1
 title="AEON：感謝日 95折（18-21/12）"|shop="AEON"|payment="AEON會員或AEON信用卡"|rate=0.05|start_date="2024-12-18"|end_date="2024-12-21"|text="AEON會員或持AEON信用卡於感謝日期間可享95折優惠"|result=1
+title="MTR Mobile：港鐵即時賞（18/12）"|shop="MTR Mobile"|text="不符合商店類型"|result=0
+title="百佳超級市場最新優惠（18/12）"|shop="百佳超級市場"|text="缺乏會員或特定支付方式門檻之具體優惠內容"|result=0
+title="惠康超級市場最新優惠（18/12）"|shop="惠康超級市場"|text="任何人均可享用的普通特價"|result=0
+title="屈臣氏最新購物優惠（18/12）"|shop="屈臣氏"|text="缺乏會員或特定支付方式門檻"|result=0
+title="萬寧：周五購物攻略（18/12）"|shop="萬寧"|start_date="2020-12-18"|end_date="2020-12-18"|applicable_days_of_week=5|text="任何人均可享受的普通特價/出位價優惠"|result=0
+title="莎莎：獨家獎賞日（18/12）"|shop="莎莎"|payment="莎莎會員"|start_date="2024-12-18"|end_date="2024-12-18"|text="12月18日莎莎會員獨家獎賞日優惠"|result=1
+title="WeChat Pay HK：大家樂 多重消費獎賞（至28/2）"|shop="大家樂"|payment="WeChat Pay HK"|end_date="2025-02-28"|text="餐廳"|result=0
+title="Daiso Japan / Living Plaza：週末優惠（至21/12）"|shop="Daiso Japan / Living Plaza"|end_date="2024-12-21"|text="任何人均可享有的週末優惠"|result=0
+title="奇華餅家：環球匯店 新帳呈獻 八折5天（至22/12）"|shop="奇華餅家"|rate=0.2|end_date="2024-12-22"|text="普通特價/新店推廣，非會員或特定支付方式優惠"|result=0
+title="AlipayHK：日日瓜分 總值2億A.Point"|shop="AlipayHK"|payment="AlipayHK"|text="支付平台通用推廣，非針對指定商店類別且涵蓋排除類別（如餐廳、百貨公司等）"|result=0
+title="KFC﻿：Marvel Studios《復仇者聯盟5：末日降臨》雙重限定福利（至31/12）"|shop="KFC"|text="餐廳"|result=0
+title="松本清：聖誕大折日 指定美妝護膚產品 85折優惠（至20/12）"|shop="松本清"|rate=0.15|start_date="2024-12-18"|end_date="2024-12-20"|text="普通特價優惠，缺乏會員或特定支付方式門檻"|result=0
+title="7-Eleven：5天限定（至22/12）"|shop="7-Eleven"|payment="yuu會員 / 恒生信用卡"|end_date="2024-12-22"|text="yuu會員購買指定維他牛奶買5送1；憑恒生信用卡以$71或+FUN Dollars換購Pickleball球拍"|result=1
+title="深水埗區防災應急活動日2026（19/12）"|shop="深水埗區防災應急活動日"|text="非指定商店類型（社區活動）"|result=0
+title="大快活：窩心優惠加碼 憑「快活關愛長者咭」惠顧 即減$6（19-27/12）"|shop="大快活"|payment="快活關愛長者咭"|amt=6|start_date="2024-12-19"|end_date="2024-12-27"|text="餐廳"|result=0
+title="黃大仙繽紛冬日嘉年華（19-27/12）"|shop="黃大仙繽紛冬日嘉年華"|start_date="2026-12-19"|end_date="2026-12-27"|text="不符合商店類型且無特定支付或會員門檻"|result=0
+title="一粥麵：限時外賣 枝竹羊腩煲 半價（19-21/12）"|shop="一粥麵"|start_date="2024-12-19"|end_date="2024-12-21"|text="餐廳"|result=0
+title="優品360：璀璨聖誕 第二撃（至24/12）"|shop="優品360"|end_date="2024-12-24"|text="任何人都可以享受的普通特價"|result=0
