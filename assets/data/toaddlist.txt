@@ -2117,3 +2117,12 @@ title="萬寧：星期三氹氹你 優惠大放送（23/12）"|shop="萬寧"|sta
 title="MTR Mobile：港鐵即時賞（23/12）"|shop="MTR Mobile"|text="不符合商店類型"|result=0
 title="百佳 / 惠康：最新優惠（23/12）"|shop="百佳"|text="任何人都可以享受的普通特價、減價宣傳"|result=0
 title="屈臣氏：星期三樂賞日（23/12）"|shop="屈臣氏"|payment="易賞錢會員"|start_date="2020-12-23"|end_date="2020-12-23"|applicable_days_of_week=3|text="易賞錢會員於星期三在屈臣氏購物可享專屬優惠"|result=1
+title="7-Eleven：7仔預購網店 今期精品（至5/1）"|shop="7-Eleven"|start_date="2023-12-23"|end_date="2024-01-05"|text="普通新品預購推廣，無會員或特定支付方式要求"|result=0
+title="大家樂：煲仔飯 +$8原煲外賣 送$12晚市優惠券"|shop="大家樂"|text="餐廳"|result=0
+title="實惠 Pricerite：送舊迎新 第2回 精選傢俬/家品 低至5折"|shop="實惠 Pricerite"|text="家具店"|result=0
+title="海港飲食：阿拉斯加長腳蟹 低至168/斤（23/12起）"|shop="海港飲食"|start_date="2023-12-23"|text="餐廳"|result=0
+title="MTR Mobile：聖誕節限定遊戲 每日賺取 10 MTR分（至3/1）"|shop="MTR Mobile"|text="不符合商店類型"|result=0
+title="爭鮮迴轉壽司：三文魚壽司 增重50%（24-27/12）"|shop="爭鮮迴轉壽司"|start_date="2024-12-24"|end_date="2024-12-27"|text="餐廳"|result=0
+title="龍豐：全新「健康應援」（至29/12）"|shop="龍豐"|end_date="2024-12-29"|text="普通特價宣傳，缺乏會員或特定支付方式門檻"|result=0
+title="美心西餅：新登場 抹茶紅豆巴斯克芝士蛋糕"|shop="美心西餅"|text="新品推廣且無會員或特定支付門檻"|result=0
+title="麥當勞App：聖誕優惠大放送（24-27/12）"|shop="麥當勞"|text="餐廳"|result=0
