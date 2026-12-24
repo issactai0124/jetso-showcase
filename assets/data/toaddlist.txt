@@ -2131,3 +2131,10 @@ title="樓上/大棧/余仁生/尚品：最新優惠（24/12）"|shop="樓上/�
 title="眼鏡88：名牌鏡架 買1送1（至3/1）"|shop="眼鏡88"|end_date="2025-01-03"|text="不符合商店類型及屬於一般減價宣傳"|result=0
 title="韓印紅：BEST健康食品優惠（至30/12）"|shop="韓印紅"|end_date="2024-12-30"|text="普通特價，非會員或特定支付優惠"|result=0
 title="EW Eikowada：開倉"|shop="EW Eikowada"|text="服裝店"|result=0
+title="第24屆 香港冬日美食節（至28/12）"|shop="香港冬日美食節"|start_date="2026-12-24"|end_date="2026-12-28"|text="展覽活動及任何人均可享有的普通特價"|result=0
+title="759 阿信屋：限時優惠（至27/12）"|shop="759 阿信屋"|end_date="2024-12-27"|text="普通特價"|result=0
+title="大家樂：火鍋牛豚大折扣（至27/12）/ 爆抵鐵板餐（至28/12）"|shop="大家樂"|text="餐廳"|result=0
+title="7-Eleven：本週優惠（至29/12） "|shop="7-Eleven"|end_date="2024-12-29"|text="任何人都可以享受的普通特價"|result=0
+title="北都花鳥蟲魚金禧展覽市集嘉年華（25-27/12）"|shop="北都花鳥蟲魚金禧展覽市集嘉年華"|start_date="2026-12-25"|end_date="2026-12-27"|text="展覽市集且無會員或支付門檻"|result=0
+title="AEON：聖誕大激賞 照價再折（25-28/12）"|shop="AEON"|start_date="2024-12-25"|end_date="2024-12-28"|text="百貨公司"|result=0
+title="海港飲食：超值全包宴（至27/1）"|shop="海港飲食"|end_date="2027-01-27"|text="餐廳"|result=0
