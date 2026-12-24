@@ -2126,3 +2126,8 @@ title="爭鮮迴轉壽司：三文魚壽司 增重50%（24-27/12）"|shop="爭�
 title="龍豐：全新「健康應援」（至29/12）"|shop="龍豐"|end_date="2024-12-29"|text="普通特價宣傳，缺乏會員或特定支付方式門檻"|result=0
 title="美心西餅：新登場 抹茶紅豆巴斯克芝士蛋糕"|shop="美心西餅"|text="新品推廣且無會員或特定支付門檻"|result=0
 title="麥當勞App：聖誕優惠大放送（24-27/12）"|shop="麥當勞"|text="餐廳"|result=0
+title="惠康超級市場最新優惠（24/12）"|shop="惠康超級市場"|text="任何人均可享受的普通特價或減價宣傳"|result=0
+title="樓上/大棧/余仁生/尚品：最新優惠（24/12）"|shop="樓上/大棧/余仁生/尚品"|start_date="2024-12-24"|text="普通特價、減價宣傳"|result=0
+title="眼鏡88：名牌鏡架 買1送1（至3/1）"|shop="眼鏡88"|end_date="2025-01-03"|text="不符合商店類型及屬於一般減價宣傳"|result=0
+title="韓印紅：BEST健康食品優惠（至30/12）"|shop="韓印紅"|end_date="2024-12-30"|text="普通特價，非會員或特定支付優惠"|result=0
+title="EW Eikowada：開倉"|shop="EW Eikowada"|text="服裝店"|result=0
