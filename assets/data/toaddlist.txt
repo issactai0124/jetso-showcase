@@ -2143,3 +2143,11 @@ title="百佳超級市場最新優惠（25/12）"|shop="百佳超級市場"|text
 title="惠康超級市場最新優惠（25/12）"|shop="惠康超級市場"|start_date="2024-12-25"|text="任何人都可以享受的普通特價"|result=0
 title="屈臣氏最新購物優惠（25/12）"|shop="屈臣氏"|text="缺乏會員或特定支付方式門檻要求，屬一般特價宣傳"|result=0
 title="萬寧：周五購物攻略（25/12）"|shop="萬寧"|text="沒有提及特定支付方式或會員要求，屬於一般宣傳"|result=0
+title="759 阿信屋：荃灣廣場店開幕 7折優惠（至27/12）"|shop="759 阿信屋"|end_date="2024-12-27"|text="任何人均可享受的普通特價/開幕優惠"|result=0
+title="南記粉麵：聖誕新年快閃網單 全單9折（25-27/12、1-3/1）"|shop="南記粉麵"|text="餐廳"|result=0
+title="Daiso Japan / Living Plaza：貨品照價 8折（至28/12）"|shop="Daiso Japan / Living Plaza"|rate=0.2|end_date="2024-12-28"|text="任何人均可享用的普通特價"|result=0
+title="龍豐：美食狂歡（至31/12）"|shop="龍豐"|end_date="2024-12-31"|text="普通特價，缺乏會員或特定支付方式門檻"|result=0
+title="荃灣區防火應急教育日（26/12）"|shop="荃灣區防火應急教育日"|text="非指定商店類型（社區活動/教育日）"|result=0
+title="7-Eleven：5天限定（至29/12）"|shop="7-Eleven"|payment="yuu 會員"|start_date="2026-12-25"|end_date="2027-01-26"|text="yuu會員購買任何牛奶飲品946毫升/950毫升可享買5送1印花優惠"|result=1
+title="大快活APP：茶市 惠顧主餐牌美食 送指定街頭小食（至30/12）"|shop="大快活"|text="餐廳"|result=0
+title="優品360：Happy 2027 New Year（至7/1）"|shop="優品360"|end_date="2027-01-07"|text="普通特價宣傳，非會員或特定支付方式優惠"|result=0
