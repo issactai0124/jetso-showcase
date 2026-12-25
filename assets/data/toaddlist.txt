@@ -2138,3 +2138,8 @@ title="7-Eleven：本週優惠（至29/12） "|shop="7-Eleven"|end_date="2024-12
 title="北都花鳥蟲魚金禧展覽市集嘉年華（25-27/12）"|shop="北都花鳥蟲魚金禧展覽市集嘉年華"|start_date="2026-12-25"|end_date="2026-12-27"|text="展覽市集且無會員或支付門檻"|result=0
 title="AEON：聖誕大激賞 照價再折（25-28/12）"|shop="AEON"|start_date="2024-12-25"|end_date="2024-12-28"|text="百貨公司"|result=0
 title="海港飲食：超值全包宴（至27/1）"|shop="海港飲食"|end_date="2027-01-27"|text="餐廳"|result=0
+title="MTR Mobile：港鐵即時賞（25/12）"|shop="MTR Mobile"|text="不符合商店類型"|result=0
+title="百佳超級市場最新優惠（25/12）"|shop="百佳超級市場"|text="普通特價宣傳，缺乏會員或特定支付方式要求"|result=0
+title="惠康超級市場最新優惠（25/12）"|shop="惠康超級市場"|start_date="2024-12-25"|text="任何人都可以享受的普通特價"|result=0
+title="屈臣氏最新購物優惠（25/12）"|shop="屈臣氏"|text="缺乏會員或特定支付方式門檻要求，屬一般特價宣傳"|result=0
+title="萬寧：周五購物攻略（25/12）"|shop="萬寧"|text="沒有提及特定支付方式或會員要求，屬於一般宣傳"|result=0
