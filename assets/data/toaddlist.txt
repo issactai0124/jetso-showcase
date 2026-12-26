@@ -2151,3 +2151,6 @@ title="荃灣區防火應急教育日（26/12）"|shop="荃灣區防火應急教
 title="7-Eleven：5天限定（至29/12）"|shop="7-Eleven"|payment="yuu 會員"|start_date="2026-12-25"|end_date="2027-01-26"|text="yuu會員購買任何牛奶飲品946毫升/950毫升可享買5送1印花優惠"|result=1
 title="大快活APP：茶市 惠顧主餐牌美食 送指定街頭小食（至30/12）"|shop="大快活"|text="餐廳"|result=0
 title="優品360：Happy 2027 New Year（至7/1）"|shop="優品360"|end_date="2027-01-07"|text="普通特價宣傳，非會員或特定支付方式優惠"|result=0
+title="萬寧：最新優惠（26/12）"|shop="萬寧"|start_date="2024-12-26"|end_date="2024-12-26"|text="普通特價或減價宣傳，缺乏會員或特定支付方式門檻"|result=0
+title="百佳超級市場最新優惠（26/12）"|shop="百佳超級市場"|start_date="2023-12-26"|text="缺乏會員或特定支付方式門檻之一般減價宣傳"|result=0
+title="惠康超級市場最新優惠（26/12）"|shop="惠康"|text="普通特價或減價宣傳，缺乏會員或特定支付方式門檻"|result=0
