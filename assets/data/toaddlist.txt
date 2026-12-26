@@ -2154,3 +2154,10 @@ title="優品360：Happy 2027 New Year（至7/1）"|shop="優品360"|end_date="2
 title="萬寧：最新優惠（26/12）"|shop="萬寧"|start_date="2024-12-26"|end_date="2024-12-26"|text="普通特價或減價宣傳，缺乏會員或特定支付方式門檻"|result=0
 title="百佳超級市場最新優惠（26/12）"|shop="百佳超級市場"|start_date="2023-12-26"|text="缺乏會員或特定支付方式門檻之一般減價宣傳"|result=0
 title="惠康超級市場最新優惠（26/12）"|shop="惠康"|text="普通特價或減價宣傳，缺乏會員或特定支付方式門檻"|result=0
+title="鈣思寶：超市限時優惠券（至31/3）"|shop="超市"|end_date="2025-03-31"|text="任何人都可以享受的普通特價/優惠券"|result=0
+title="MOS Burger ：限時 X'mas Set 優惠（至31/12）"|shop="MOS Burger"|start_date="2026-12-21"|end_date="2026-12-31"|text="餐廳"|result=0
+title="JHC 真好城：全場商品 買4送1"|shop="JHC 真好城"|text="任何人均可享受的普通特價優惠，缺乏會員或特定支付方式門檻"|result=0
+title="聖安娜：日日至抵價（至6/1）"|shop="聖安娜"|end_date="2025-01-06"|text="普通特價，任何人均可享有"|result=0
+title="海港飲食：長腳蟹/龍蝦乳豬宴（至27/1）"|shop="海港飲食"|end_date="2027-01-27"|text="餐廳"|result=0
+title="Uniqlo：年末優惠（至31/12）"|shop="Uniqlo"|end_date="2024-12-31"|text="服裝店"|result=0
+title="AEON：日本食品節（至6/1）"|shop="AEON"|end_date="2024-06-01"|text="百貨公司且為普通特價宣傳，無會員或特定支付門檻"|result=0
