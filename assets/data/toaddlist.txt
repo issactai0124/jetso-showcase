@@ -2165,3 +2165,12 @@ title="萬寧：今日出位價（27/12）"|shop="萬寧"|start_date="2024-12-27
 title="百佳超級市場最新優惠（27/12）"|shop="百佳超級市場"|start_date="2023-12-27"|text="資訊不足且未提及會員或特定支付方式要求"|result=0
 title="惠康超級市場最新優惠（27/12）"|shop="惠康"|text="普通特價或推廣活動"|result=0
 title="樓上：最新優惠（27/12）"|shop="樓上"|text="普通特價、減價宣傳"|result=0
+title="宜家 IKEA：美食站/瑞典餐廳 本月精選（至31/12）"|shop="宜家 IKEA"|end_date="2024-12-31"|text="餐廳、家具店"|result=0
+title="渣打信用卡：奇華餅家 賀年糕品 8折優惠（至22/1）"|shop="奇華餅家"|payment="渣打信用卡"|rate=0.2|end_date="2025-01-22"|text="憑渣打信用卡於奇華餅家購買賀年糕品可享8折優惠"|result=1
+title="大家樂：Club100會員限定 全日賞（至24/1）"|shop="大家樂"|text="餐廳"|result=0
+title="OK便利店：會員至抵價（至30/12）"|shop="OK便利店"|payment="會員"|end_date="2024-12-30"|text="OK便利店會員可享會員至抵價優惠至12月30日"|result=1
+title="連接西九文化區和大角嘴的行人通道 12月28日開放"|shop="西九文化區"|start_date="2024-12-28"|text="非指定商店類型"|result=0
+title="龍豐：每週精選推廣（28/12-3/1）"|shop="龍豐"|start_date="2024-12-28"|end_date="2025-01-03"|text="任何人都可以享受的普通特價、減價宣傳"|result=0
+title="大家樂：會員限定 手機點餐 全日滿$50 減$10（28-31/12）"|shop="大家樂"|payment="會員"|min_spend=50|amt=10|start_date="2024-12-28"|end_date="2024-12-31"|text="餐廳"|result=0
+title="AEON：賀年年糕推廣（至24/1）"|shop="AEON"|end_date="2025-01-24"|text="普通特價或減價宣傳"|result=0
+title="一粥麵：外賣快閃優惠（28-31/12）"|shop="一粥麵"|start_date="2024-12-28"|end_date="2024-12-31"|text="餐廳"|result=0
