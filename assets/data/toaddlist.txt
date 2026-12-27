@@ -2161,3 +2161,7 @@ title="聖安娜：日日至抵價（至6/1）"|shop="聖安娜"|end_date="2025-
 title="海港飲食：長腳蟹/龍蝦乳豬宴（至27/1）"|shop="海港飲食"|end_date="2027-01-27"|text="餐廳"|result=0
 title="Uniqlo：年末優惠（至31/12）"|shop="Uniqlo"|end_date="2024-12-31"|text="服裝店"|result=0
 title="AEON：日本食品節（至6/1）"|shop="AEON"|end_date="2024-06-01"|text="百貨公司且為普通特價宣傳，無會員或特定支付門檻"|result=0
+title="萬寧：今日出位價（27/12）"|shop="萬寧"|start_date="2024-12-27"|end_date="2024-12-27"|text="任何人均可享受的普通特價"|result=0
+title="百佳超級市場最新優惠（27/12）"|shop="百佳超級市場"|start_date="2023-12-27"|text="資訊不足且未提及會員或特定支付方式要求"|result=0
+title="惠康超級市場最新優惠（27/12）"|shop="惠康"|text="普通特價或推廣活動"|result=0
+title="樓上：最新優惠（27/12）"|shop="樓上"|text="普通特價、減價宣傳"|result=0
