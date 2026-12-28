@@ -2180,3 +2180,16 @@ title="百佳超級市場最新優惠（28/12）"|shop="百佳超級市場"|text
 title="屈臣氏：最新優惠（28/12）"|shop="屈臣氏"|text="缺乏會員或特定支付方式門檻資訊"|result=0
 title="惠康超級市場最新優惠（28/12）"|shop="惠康超級市場"|text="缺乏會員或特定支付方式門檻資訊，屬一般減價宣傳"|result=0
 title="龍寶酒家：最新優惠（28/12）"|shop="龍寶酒家"|text="餐廳"|result=0
+title="Pepper Lunch：肉の日 黑椒牛肉飯 免費增至最大肉量（至31/12）"|shop="Pepper Lunch"|start_date="2026-12-28"|end_date="2026-12-31"|text="餐廳"|result=0
+title="KFC：跨年新味驚喜 - 蝦蝦醬"|shop="KFC"|text="餐廳"|result=0
+title="裕華國貨：減價後再88折（至30/12）"|shop="裕華國貨"|end_date="2024-12-30"|text="百貨公司"|result=0
+title="美心MX：新年限定 快閃優惠（至8/1）"|shop="美心MX"|start_date="2026-12-28"|end_date="2027-01-08"|text="餐廳、任何人都可以享受的普通特價"|result=0
+title="TONYMOLY：2027新年大減價 全場低至3折（至3/1）"|shop="TONYMOLY"|rate=0.7|end_date="2027-01-03"|text="普通特價/減價宣傳"|result=0
+title="麥當勞App：年終倒數優惠（至31/12）"|shop="麥當勞"|end_date="2024-12-31"|text="餐廳"|result=0
+title="GU：年末減價（至3/1）"|shop="GU"|text="服裝店"|result=0
+title="稻香：深海直送長腳蟹 $198/斤"|shop="稻香"|text="餐廳"|result=0
+title="Châteraisé：隕石泡芙(薄荷朱古力) 買1送1（至7/1）"|shop="Châteraisé"|min_spend=17|rate=0.5|amt=17|start_date="2026-12-26"|end_date="2027-01-07"|text="任何人都可以享受的普通特價，缺乏會員或特定支付方式門檻"|result=0
+title="OK便利店：限時優惠（至3/1）"|shop="OK便利店"|end_date="2025-01-03"|text="任何人都可以享受的普通特價"|result=0
+title="真好城 JHC：買滿$60 送$15現金優惠券"|shop="真好城 JHC"|min_spend=60|amt=15|text="任何人均可享有的普通特價，且商店類型不符"|result=0
+title="GODIVA：黑巧克力味軟雪糕 買1送1（29-30/12）"|shop="GODIVA"|start_date="2024-12-29"|end_date="2024-12-30"|text="任何人都可以享受的普通特價"|result=0
+title="大家樂：蛇羹•臘味飯 2人餐 $99（29-31/12）"|shop="大家樂"|text="餐廳"|result=0
