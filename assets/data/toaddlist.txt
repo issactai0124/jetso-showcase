@@ -2203,3 +2203,9 @@ title="海港薈：鮑魚皇子豬全包宴（至21/1）"|shop="海港薈"|text=
 title="龍豐：每週至抵「豐搶價」 （至4/1）"|shop="龍豐"|end_date="2024-04-01"|text="普通特價宣傳，非會員或特定支付方式專屬"|result=0
 title="名牌運動服飾特賣 低至1折（30/12-4/1）"|shop="名牌運動服飾"|start_date="2024-12-30"|end_date="2025-01-04"|text="服裝店"|result=0
 title="KFC：年尾「肯！抵 Deal」（至31/12）"|shop="KFC"|start_date="2023-12-28"|end_date="2023-12-31"|text="餐廳"|result=0
+title="大快活APP：手機點餐 85折優惠（至4/1）"|shop="大快活"|text="餐廳"|result=0
+title="AEON：周三新鮮日（30/12）"|shop="AEON"|text="任何人均可享有的普通特價優惠"|result=0
+title="OK便利店：限時優惠（20/12-3/1）"|shop="OK便利店"|start_date="2024-12-20"|end_date="2025-01-03"|text="任何人都可以享受的普通特價"|result=0
+title="大家樂：激安 牛・豚旨味鍋物 $49（至11/1）"|shop="大家樂"|text="餐廳"|result=0
+title="一田：新春お楽買祭（30/12-10/2）"|shop="一田"|start_date="2024-12-30"|end_date="2025-02-10"|text="百貨公司及普通特價宣傳"|result=0
+title="萬寧：星期三氹氹你 優惠大放送（30/12）"|shop="萬寧"|applicable_days_of_week="3"|text="一般減價推廣，非會員或特定支付方式專屬"|result=0
