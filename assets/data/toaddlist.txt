@@ -2215,3 +2215,7 @@ title="大家樂：飽肚抵食新滋味"|shop="大家樂"|text="餐廳"|result=
 title="海馬牌：迎元旦 慶新春"|shop="海馬牌"|text="家具店"|result=0
 title="紅磡新海濱 5000架無人機展演（30/12、1/1）"|shop="紅磡新海濱"|text="非指定商店類型（活動/景點）且為大眾活動"|result=0
 title="東海堂：升級版 切餅系列 "|shop="東海堂"|text="任何人均可享有的新品推廣"|result=0
+title="Uniqlo：衝擊價格 多款保暖羽絨服 直降$200"|shop="Uniqlo"|text="服裝店"|result=0
+title="華御結：驚喜優惠價 換購Panda Friends禮品"|shop="華御結"|text="任何人均可享受的普通特價/換購優惠，非會員或特定支付方式專屬"|result=0
+title="7-Eleven：今期「$10一口價」限時優惠（至12/1）"|shop="7-Eleven"|payment="yuu會員"|rate=0.167|end_date="2025-01-12"|text="yuu 會員購買指定盒裝牛奶飲品200/ 236毫升買5送1"|result=1
+title="Pizza Hut x 24/7 FITNESS：GYM寶滋味一人餐"|shop="Pizza Hut"|text="餐廳"|result=0
