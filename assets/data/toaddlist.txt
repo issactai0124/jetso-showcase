@@ -2209,3 +2209,9 @@ title="OK便利店：限時優惠（20/12-3/1）"|shop="OK便利店"|start_date=
 title="大家樂：激安 牛・豚旨味鍋物 $49（至11/1）"|shop="大家樂"|text="餐廳"|result=0
 title="一田：新春お楽買祭（30/12-10/2）"|shop="一田"|start_date="2024-12-30"|end_date="2025-02-10"|text="百貨公司及普通特價宣傳"|result=0
 title="萬寧：星期三氹氹你 優惠大放送（30/12）"|shop="萬寧"|applicable_days_of_week="3"|text="一般減價推廣，非會員或特定支付方式專屬"|result=0
+title="MTR Mobile：港鐵即時賞（30/12）"|shop="MTR"|text="不符合商店類型（交通/公共事業）"|result=0
+title="屈臣氏：星期三樂賞日（30/12）"|shop="屈臣氏"|payment="易賞錢會員"|start_date="2020-12-30"|end_date="2020-12-30"|applicable_days_of_week=3|text="易賞錢會員於星期三在屈臣氏購物可享樂賞日優惠"|result=1
+title="大家樂：飽肚抵食新滋味"|shop="大家樂"|text="餐廳"|result=0
+title="海馬牌：迎元旦 慶新春"|shop="海馬牌"|text="家具店"|result=0
+title="紅磡新海濱 5000架無人機展演（30/12、1/1）"|shop="紅磡新海濱"|text="非指定商店類型（活動/景點）且為大眾活動"|result=0
+title="東海堂：升級版 切餅系列 "|shop="東海堂"|text="任何人均可享有的新品推廣"|result=0
