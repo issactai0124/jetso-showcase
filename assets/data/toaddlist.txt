@@ -2219,3 +2219,4 @@ title="Uniqlo：衝擊價格 多款保暖羽絨服 直降$200"|shop="Uniqlo"|tex
 title="華御結：驚喜優惠價 換購Panda Friends禮品"|shop="華御結"|text="任何人均可享受的普通特價/換購優惠，非會員或特定支付方式專屬"|result=0
 title="7-Eleven：今期「$10一口價」限時優惠（至12/1）"|shop="7-Eleven"|payment="yuu會員"|rate=0.167|end_date="2025-01-12"|text="yuu 會員購買指定盒裝牛奶飲品200/ 236毫升買5送1"|result=1
 title="Pizza Hut x 24/7 FITNESS：GYM寶滋味一人餐"|shop="Pizza Hut"|text="餐廳"|result=0
+title="AEON：感謝日 95折（31/12-3/1）"|shop="AEON"|payment="AEON會員/信用卡"|rate=0.05|start_date="2024-12-31"|end_date="2025-01-03"|text="AEON感謝日期間，會員或持指定信用卡簽帳可享95折優惠"|result=1
