@@ -2234,3 +2234,13 @@ title="百佳超市：全單88折（1/1）"|shop="百佳"|payment="AlipayHK"|min
 title="大家樂：新年抵食連發（1-12/1）"|shop="大家樂"|text="餐廳"|result=0
 title="佳宝食品超級市場：週週佳驚喜（1-7/1）"|shop="佳宝食品超級市場"|start_date="2024-01-01"|end_date="2024-01-07"|text="任何人都可以享受的普通特價、減價宣傳"|result=0
 title="麥當勞：全新「朱古力熱香餅」/ 鴛鴦熱香餅精選套餐/板燒雞腿珍寶套餐/脆薯餅 全日供應（1/1）"|shop="麥當勞"|text="餐廳"|result=0
+title="MTR Mobile：港鐵即時賞（1/1）"|shop="MTR"|payment="MTR Mobile會員"|text="不符合商店類型"|result=0
+title="百佳超級市場最新優惠（1/1）"|shop="百佳超級市場"|text="缺乏具體優惠詳情及會員或特定支付方式門檻"|result=0
+title="惠康超級市場最新優惠（1/1）"|shop="惠康超級市場"|text="缺乏會員或特定支付門檻資訊"|result=0
+title="萬寧：周五購物攻略（1/1）"|shop="萬寧"|text="任何人都可以享受的普通特價"|result=0
+title="AlipayHK：百佳超市 掃碼領優惠券（1/1）"|shop="百佳超市"|payment="AlipayHK"|text="使用AlipayHK於百佳超市掃碼領取優惠券"|result=1
+title="牙膏最新優惠（1/1）"|text="缺乏具體商店資訊及會員/特定支付門檻"|result=0
+title="759 阿信屋：樂悠咭尊享 7折優惠（至3/1）"|shop="759 阿信屋"|payment="樂悠咭"|rate=0.3|start_date="2027-01-01"|end_date="2027-01-03"|applicable_days_of_week=5,6,7|text="於門市出示樂悠咭並完成付款可享7折優惠"|result=1
+title="包點先生：新登場 迷你懷舊蜜汁叉燒包"|shop="包點先生"|text="任何人均可享用的新品推廣優惠，缺乏會員或特定支付方式門檻"|result=0
+title="JHC 真好城：網店限時優惠（至3/1）"|shop="JHC真好城"|start_date="2026-12-31"|end_date="2027-01-03"|text="任何人均可使用的普通優惠碼，非會員或特定支付方式專屬"|result=0
+title="大家樂：1.1月月雙賞 樂賞分快閃換領優惠（至3/1）"|shop="大家樂"|payment="Club 100"|end_date="2027-01-03"|text="餐廳"|result=0
