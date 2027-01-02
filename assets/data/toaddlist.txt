@@ -2252,3 +2252,14 @@ title="麥當勞App：「麥麥勁賞」優惠 - $10九件麥樂雞/$10聰明豆
 title="優品360：最新優惠（至7/1）"|shop="優品360"|end_date="2024-07-01"|text="任何人都可以享受的普通特價"|result=0
 title="萬寧：最新優惠（2/1）"|shop="萬寧"|text="普通特價/減價宣傳"|result=0
 title="惠康超級市場最新優惠（2/1）"|shop="惠康超級市場"|text="任何人都可以享受的普通特價、減價宣傳"|result=0
+title="百佳超級市場最新優惠（2/1）"|shop="百佳超級市場"|text="缺乏會員或特定支付方式門檻資訊，屬於一般減價宣傳"|result=0
+title="大家樂：火鍋堅料大折日（至4/1）"|shop="大家樂"|text="餐廳"|result=0
+title="龍豐：美食狂歡（至7/1）"|shop="龍豐"|end_date="2024-07-01"|text="普通特價，缺乏會員或特定支付方式門檻"|result=0
+title="元氣壽司：開運祭り"|shop="元氣壽司"|text="餐廳"|result=0
+title="MUJI：精選羽絨服飾優惠"|shop="MUJI"|text="服裝店"|result=0
+title="東海堂：全新「巴西莓忌廉Cake Light」"|shop="東海堂"|payment="Eatizen美心薈會員"|rate=0.1|text="Eatizen美心薈會員專享9折購買巴西莓忌廉Cake Light"|result=1
+title=" 開心好食好玩嘉年華（3/1）"|shop="開心好食好玩嘉年華"|text="非指定商店類型（活動/嘉年華）且缺乏會員或特定支付門檻"|result=0
+title="WeChat Pay HK / 微信支付：港九小輪 掃碼即得總值$6優惠（至28/2）"|shop="港九小輪"|payment="WeChat Pay HK"|amt=6|end_date="2025-02-28"|text="非指定商店類型"|result=0
+title="美心西餅：中式糕點 - 椰汁馬豆糕/椰汁班蘭糕"|shop="美心西餅"|start_date="2025-01-13"|text="任何人均可享用的普通特價/新品推廣"|result=0
+title="Uniqlo：New Year Sale（至7/1）"|shop="Uniqlo"|end_date="2024-01-07"|text="服裝店"|result=0
+title="大生生活超市：2027迎新第1deal 開年精選優惠（至15/1）"|shop="大生生活超市"|end_date="2027-01-15"|text="任何人都可以享受的普通特價、減價宣傳"|result=0
